@@ -1,0 +1,5 @@
+{
+  "name": "sql-expert-plugin",
+  "description": "Provides the sql-expert subagent for designing, reviewing, optimizing, and executing PostgreSQL queries.",
+  "version": "1.0.0"
+}
